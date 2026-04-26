@@ -1,0 +1,55 @@
+@import "./variables.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Inter", sans-serif;
+}
+
+/* Layout helpers */
+.container {
+  padding: var(--space-lg);
+}
+
+.card {
+  background: var(--color-card);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+  border: 1px solid var(--color-border);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Utility */
+.muted {
+  color: var(--color-muted);
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* Priority colors */
+.badge.high {
+  background: var(--priority-high);
+}
+
+.badge.medium {
+  background: var(--priority-medium);
+}
+
+.badge.low {
+  background: var(--priority-low);
+}
